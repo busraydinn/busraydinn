@@ -4,7 +4,6 @@
   </a>
   <p align="left" height="40">
   <img src="https://img.shields.io/badge/C++-0099FF?style=plastic&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-FF8C00?style=plastic&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/C%23-A855F7?style=plastic&logo=csharp&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-FFD43B?style=plastic&logo=python&logoColor=306998"/>
   <img src="https://img.shields.io/badge/VHDL-00A6D6?style=plastic&logo=microchip&logoColor=white"/>
