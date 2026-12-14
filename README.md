@@ -20,10 +20,7 @@ I am a **B.Sc. in Computer Engineering** and I am currently pursuing my **M.Sc. 
  
 
 ### 🔭 Research & Engineering Focus
-- 🔌 Embedded Systems 
 - 📡 Satellite Communication Systems 
-- 🚀 Simulation and Modelling
- 
 
 ### 📫 Let's Connect
 - 💼 **LinkedIn:** (https://www.linkedin.com/in/busraydinn/)
