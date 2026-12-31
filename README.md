@@ -19,9 +19,6 @@
 I am a **B.Sc. in Computer Engineering** and I am currently pursuing my **M.Sc. in Electronics and Communication Engineering**.
  
 
-### 🔭 Research & Engineering Focus
-- 📡 Satellite Communication Systems 
-
 ### 📫 Let's Connect
 - 💼 **LinkedIn:** (https://www.linkedin.com/in/busraydinn/)
 - 📧 **Personal Website:** (https://busraydin.com/) 
