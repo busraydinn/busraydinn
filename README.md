@@ -39,7 +39,7 @@ M.Sc. Student in Electronics and Communication Engineering
 </p>
 
 <p align="center">
-<i>Engineering ideas into reality, one project at a time. 🚀</i>
+<i> 🚀</i>
 </p>
 <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:673AB7&height=100&section=footer" width="100%"/>
